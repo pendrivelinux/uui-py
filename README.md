@@ -11,7 +11,7 @@ Pick a distribution or ISO, pick a USB drive, and UUI makes it bootable (UEFI an
 - Linux live USBs, Windows installers and rescue tools from ISO files
 - Persistence for supported Linux distributions
 - Add several ISOs at once and manage what's installed
-- Install PendriveLinux OS from the OS Image tab
+- Install [PendriveLinux OS](https://pendrivelinux.com/os/) from the OS Image tab
 - Test boot the drive without restarting
 - Drive safety: disks with an operating system are hidden, and erasing one requires typing ERASE
 
