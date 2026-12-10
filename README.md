@@ -1,6 +1,6 @@
 # UUI Py (Universal USB Installer)
 
-**Universal USB Installer (UUI)** is a free bootable USB creator from [PendriveLinux](https://pendrivelinux.com), first released in 2008. UUI Py is the cross-platform version: one Python codebase that runs natively on Windows and Linux.
+**Universal USB Installer (UUI)** is a free bootable USB creator from [PendriveLinux](https://pendrivelinux.com). UUI Py is the cross-platform version: one Python codebase that runs natively on Windows and Linux.
 
 Pick a distribution or ISO, pick a USB drive, and UUI makes it bootable (UEFI and BIOS).
 
