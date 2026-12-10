@@ -6,6 +6,7 @@
 - Errors UUI carries on from (a drive unplugged mid-scan, a busy file) are now noted in `errors.log` next to UUI's settings.
 - Eject (Windows) works like "Safely Remove Hardware": it now also works for USB drives Windows shows as "Local Disk", checks that the drive really went away, and says what's blocking it when Windows refuses.
 - Fixed (Windows): reinstalling PendriveLinux OS over an existing OS partition could fail with "WriteFile failed: Incorrect function". UUI now waits for Windows to pick up the new partition, and if Windows still refuses the write, tells you to unplug and replug the drive.
+- Fixed (Windows): Ubuntu-style persistence files (casper-rw, writable) weren't formatted as ext4, because two files mke2fs needs (cygwin1.dll, cyggcc_s-1.dll) were missing.
 - Quicker Windows builds; Linux builds can't print a "pkg_resources is deprecated" warning at startup.
 
 ## 1.0.0.6
