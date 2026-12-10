@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build output
+build/
+dist/
+*.spec
+*.exe
+!*Windows/tools/**/*.exe
+*.AppImage
+
+# Fetched at build time by fetch_ventoy.py
+*/tools/ventoy-*-windows.zip
+*Linux/ventoy-*-linux.tar.gz
+*Linux/ventoy-*/
+
+# Per-user runtime settings and logs
+uui_settings.json
+yumi_settings.json
+errors.log
+
+# Archives of old source snapshots
+*.7z

@@ -1,0 +1,664 @@
+{
+  "_readme": "Separate from distros.json - maps distro name to a download resolver config. Generated from distros.json's `dl` field classification plus manually-verified directory-tree bases for the most common distros. See iso_resolver.py.",
+  "entries": {
+    "Ubuntu": {
+      "type": "dirtree",
+      "base": "https://releases.ubuntu.com/",
+      "pattern": "ubuntu-*.iso",
+      "max_hops": 1,
+      "verified": true
+    },
+    "Ubuntu Server": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Kubuntu": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/kubuntu/releases/",
+      "pattern": "kubuntu-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Lubuntu": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/lubuntu/releases/",
+      "pattern": "lubuntu-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Xubuntu": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/xubuntu/releases/",
+      "pattern": "xubuntu-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Ubuntu Budgie": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/ubuntu-budgie/releases/",
+      "pattern": "ubuntu-budgie-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Ubuntu Cinnamon": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/ubuntucinnamon/releases/",
+      "pattern": "ubuntucinnamon-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Ubuntu Mate": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/ubuntu-mate/releases/",
+      "pattern": "ubuntu-mate-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Ubuntu Studio": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/ubuntustudio/releases/",
+      "pattern": "ubuntustudio-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Ubuntu Unity": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/ubuntu-unity/releases/",
+      "pattern": "ubuntu-unity-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Edubuntu": {
+      "type": "dirtree",
+      "base": "https://cdimage.ubuntu.com/edubuntu/releases/",
+      "pattern": "edubuntu-*.iso",
+      "max_hops": 2,
+      "verified": true
+    },
+    "Linux Mint": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Linux Mint Debian": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "CentOS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Rocky Linux": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "AlmaLinux": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "ClearLinux": {
+      "type": "unsupported",
+      "reason": "Discontinued by Intel in July 2025; clearlinux.org is offline."
+    },
+    "Debian Live": {
+      "type": "dirtree",
+      "base": "https://cdimage.debian.org/cdimage/release/current-live/amd64/iso-hybrid/",
+      "pattern": "debian-live-*.iso",
+      "max_hops": 0,
+      "verified": true
+    },
+    "Fedora": {
+      "type": "dirtree",
+      "base": "https://download.fedoraproject.org/pub/fedora/linux/releases/",
+      "pattern": "Fedora-*-Live-*.iso",
+      "max_hops": 4,
+      "verified": true
+    },
+    "Fedora Server": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "OpenSUSE": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Puppy Linux": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Vanilla dPup": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Puppy Arcade": {
+      "type": "direct_file",
+      "url": "https://archive.org/download/Puppy_Linux_Puppy_Arcade/slacko_arcade.iso",
+      "verified": false,
+      "note": "Static URL taken from distros.json; some have a version number baked into the filename and will need periodic re-checking."
+    },
+    "Slacko Puppy": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "SLAX (Tiny Slackware Based Distro)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Slitaz (Another Tiny Distro)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "TinyCore": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Academix": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/academix/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Aerynos": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "AmogOS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "AntiX": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/antix-linux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Alpine Linux": {
+      "type": "dirtree",
+      "base": "https://dl-cdn.alpinelinux.org/alpine/latest-stable/releases/x86_64/",
+      "pattern": "alpine-standard-*-x86_64.iso",
+      "max_hops": 0,
+      "verified": true,
+      "note": "The 'standard' x86_64 image from the current stable branch (the folder also has extended / virt / xen images and _rc builds)."
+    },
+    "Archbang": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/archbang/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Archlinux": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Bluestar Linux": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/bluestarlinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Bodhi": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/bodhilinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "CAELinux (Computer Aided Engineering)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/caelinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "CachyOS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Calculate Linux Desktop": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Cub Linux": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/cublinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Deepin": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/deepin/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Elementary OS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Endeavour OS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Feren OS": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/ferenoslinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Fyde OS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Garuda Linux": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "KDE Neon": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "KNOPPIX": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "KXStudio": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/kxstudio/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "LinuxFX": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/linuxfxdevil/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Linux Kid X": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/linuxkidx/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Linux Lite": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "LXLE Desktop": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/lxle/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Manjaro": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "mintyMac": {
+      "type": "sourceforge_latest",
+      "url": "http://sourceforge.net/projects/mintymacpremium/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "MX Linux": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/mx-linux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Netrunner": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "NixOS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Nobara Linux": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "OpenMandriva": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/openmandriva/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "OSGeo Live": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/osgeo-live/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "ParrotOS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "PCLinuxOS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Peach OSI": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Pear Linux": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/pearoslinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Peppermint": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Pinguy OS": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/pinguy-os/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Porteus": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "POP!_OS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Proxmox": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Q4OS": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/q4os/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Raspberry Pi Desktop": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Skywave": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/skywavelinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "LuninuX OS": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/luninuxos/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Solus": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "SolydX": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Sparky Linux": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/sparkylinux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Sugar on a Stick": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Terralinux": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/terralinuxos/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "TrueNAS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Uberstudent": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/uberstudent/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Ultimate Edition": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/ultimateedition/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "VOID Linux": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Zorin OS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "JustBrowsing": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/justbrowsing/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Kodachi (Anonymous Browsing)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/linuxkodachi/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Tails (Anonymous Browsing)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Antivirus Live CD (Virus Scanner)": {
+      "type": "sourceforge_latest",
+      "url": "http://sourceforge.net/projects/antiviruslivecd/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "AOSS (Malware Scanner)": {
+      "type": "unsupported",
+      "reason": "PC Tools (Symantec) was discontinued in Dec 2013 - download.pctools.com no longer resolves, and no official mirror or archive.org copy of AOSS.iso was found (checked 2026-08-18). There is no automatable source for this ISO anymore."
+    },
+    "AVIRA AntiVir Rescue CD (Virus Scanner)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Dr.Web LiveDisk": {
+      "type": "direct_file",
+      "url": "https://download.geo.drweb.com/pub/drweb/livedisk/drweb-livedisk-900-cd.iso",
+      "verified": false,
+      "note": "Static URL taken from distros.json; some have a version number baked into the filename and will need periodic re-checking."
+    },
+    "Desinfec't 2013": {
+      "type": "unsupported",
+      "reason": "no_source"
+    },
+    "ESET SysRescue Live": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "F-Secure Rescue CD": {
+      "type": "unsupported",
+      "reason": "download.f-secure.com no longer resolves (dead 2026-11-20); vendor info page only, no direct ISO link."
+    },
+    "GDATA Rescue CD": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Kaspersky Rescue Disk (Antivirus Scanner)": {
+      "type": "unsupported",
+      "reason": "krd.iso direct link returns 403 / appears dead (2026-11-20); vendor support page only."
+    },
+    "Acronis True Image": {
+      "type": "unsupported",
+      "reason": "no_source"
+    },
+    "Boot Repair Disk": {
+      "type": "direct_file",
+      "url": "https://sourceforge.net/projects/boot-repair-cd/files/boot-repair-disk-64bit.iso/download",
+      "verified": false,
+      "note": "Static URL taken from distros.json; some have a version number baked into the filename and will need periodic re-checking."
+    },
+    "Clonezilla (Backup + Clone Tool)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/clonezilla/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "DBAN (Hard Drive Nuker)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/dban/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "DRBL (Diskless Remote Boot in Linux)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/drbl/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "EASEUS Disk Copy (Disk Cloning Tool)": {
+      "type": "direct_file",
+      "url": "https://download.easeus.com/free/EaseUS_DiskCopy_Home.exe",
+      "verified": false,
+      "note": "Static URL taken from distros.json; some have a version number baked into the filename and will need periodic re-checking."
+    },
+    "Finnix x86/64- BIOS ONLY": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "GParted (Partition Tool)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/gparted/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "G4L (Ghost For Linux)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/g4l/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "GRML (system rescue)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Memtest86 (Memory Testing Tool)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Memtest86+ (Memory Testing Tool)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Ophcrack (Password Finder)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Redo Backup And Recovery (Recovery Tool)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/redobackup/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Rescatux (Boot Repair)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/rescatux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Rescuezilla (Backup + Clone Tool)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Rip Linux (Recovery Distro) - BIOS ONLY": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/riplinuxmeta4s/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "SystemRescue": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Trinity Rescue Kit - BIOS ONLY": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Ultimate Boot CD (Diagnostics Tools) - BIOS ONLY": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "BackBox (Penetration Testing)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Caine (Penetration Testing)": {
+      "type": "direct_file",
+      "url": "https://www.caine-live.net/Downloads/caine14.0.iso",
+      "verified": true,
+      "note": "Verified 2026-08-18 against the official Downloads page (caine-live.net/page5/page5.html), which lists this as the current release (CAINE 14.0 'Lightstream', 24 Mar 2025). The previous URL (deb.parrot.sh/.../caine12.4.iso) pointed at both a stale mirror host and an outdated version - caine-live.net also lists Mirror CFItaly (https://cfitaly.net/caine/caine14.0.iso) and Mirror Parrot (https://download.parrot.sh/parrot/iso/caine/caine14.0.iso) as alternates if this primary host is ever unreachable."
+    },
+    "Demon Linux (Penetration Testing)": {
+      "type": "unsupported",
+      "reason": "demonlinux.com is offline (HTTP 522 on 2026-11-20); no known download source."
+    },
+    "Kali Linux (Penetration Testing)": {
+      "type": "dirtree",
+      "base": "https://cdimage.kali.org/current/",
+      "pattern": "kali*live*.iso",
+      "max_hops": 0,
+      "verified": true
+    },
+    "Matriux (Penetration Testing)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/matriux/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Wifislax (Wireless Penetration Testing)": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Xiaopan (Penetration Testing)": {
+      "type": "sourceforge_latest",
+      "url": "https://sourceforge.net/projects/xiaopanos/files/latest/download",
+      "verified": false,
+      "note": "SourceForge auto-redirect; generally reliable but confirm the project's 'latest' upload is actually the ISO."
+    },
+    "Windows 11 Installer ISO": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Windows 10 Installer ISO": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Hiren's BootCD PE": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Sergei Strelec WinPE": {
+      "type": "unsupported",
+      "reason": "no_source"
+    },
+    "Other Windows PE ISO": {
+      "type": "unsupported",
+      "reason": "no_source"
+    },
+    "Phoenix LiteOS": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Windows X-Lite": {
+      "type": "unsupported",
+      "reason": "landing_page_only"
+    },
+    "Try an Unlisted ISO/IMG": {
+      "type": "unsupported",
+      "reason": "no_source"
+    }
+  }
+}

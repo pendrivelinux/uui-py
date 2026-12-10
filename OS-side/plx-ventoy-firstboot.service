@@ -1,0 +1,14 @@
+[Unit]
+Description=Detect PendriveLinux running from a Ventoy drive
+DefaultDependencies=no
+After=systemd-remount-fs.service
+Before=local-fs-pre.target sysinit.target plx-sync-esp.service plx-grow-root.service plx-disk-setup.service plx-vtoy-host.service
+ConditionPathExists=!/var/lib/plx/vtoy-mode
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/plx-ventoy-firstboot
+RemainAfterExit=yes
+
+[Install]
+WantedBy=sysinit.target
