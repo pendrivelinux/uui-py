@@ -46,6 +46,10 @@ UUI writes to disks, so it needs administrator (Windows) or root (Linux) rights.
 
 Ventoy is downloaded at build time by `fetch_ventoy.py`, so it is not stored in this repository.
 
+## Bug reports and feedback
+
+This repository doesn't take issues or pull requests. For bug reports and feedback, please use the [official page](https://pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/).
+
 ## Credits and license
 
 UUI is licensed under the GNU GPL v2 (see `license.txt` and `UUI-Copying.txt`). It uses the official, unmodified [Ventoy](https://github.com/ventoy/Ventoy) boot engine. Background and credits: `UUI-Readme.txt`.
