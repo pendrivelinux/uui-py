@@ -18,10 +18,10 @@ if not exist "!SOURCE!" (
 :: running or the user lacks permission.
 PowerShell -Command "Add-MpPreference -ExclusionPath '%SCRIPT_DIR%' -ErrorAction SilentlyContinue" >nul 2>nul
 
-:: ── Verify Python 3.9+ ─────────────────────────────────────────────────────────
-py -3 -c "import sys" >nul 2>nul
+:: ── Verify Python 3.12 ─────────────────────────────────────────────────────────
+py -3.12 -c "import sys" >nul 2>nul
 if %errorlevel% neq 0 (
-    echo ERROR: Python not found via the `py` launcher. Install it and try again.
+    echo ERROR: Python 3.12 not found via the `py` launcher. Install it and try again.
     pause
     exit /b 1
 )
@@ -37,7 +37,7 @@ echo ver = lines[0].split(chr(34^)^)[1] if lines else ''
 echo print(ver^)
 ) > "%VERPY%"
 set "APP_VER="
-for /f "usebackq delims=" %%V in (`py -3 "%VERPY%" "!SOURCE!"`) do set "APP_VER=%%V"
+for /f "usebackq delims=" %%V in (`py -3.12 "%VERPY%" "!SOURCE!"`) do set "APP_VER=%%V"
 del "%VERPY%" >nul 2>nul
 if "!APP_VER!"=="" (
     echo ERROR: could not read VERSION from !SOURCE!
@@ -48,10 +48,10 @@ echo Detected VERSION: !APP_VER!
 set "OUTPUT_EXE=uui_py-!APP_VER!.exe"
 
 :: ── Install/upgrade Nuitka silently ───────────────────────────────────────────
-py -3 -m pip install --quiet --upgrade nuitka ordered-set zstandard >nul 2>nul
+py -3.12 -m pip install --quiet --upgrade nuitka ordered-set zstandard >nul 2>nul
 
 :: ── Check tkinter ─────────────────────────────────────────────────────────────
-py -3 -c "import tkinter" >nul 2>nul
+py -3.12 -c "import tkinter" >nul 2>nul
 if %errorlevel% neq 0 (
     echo ERROR: tkinter missing from this Python installation.
     pause
@@ -148,7 +148,7 @@ if not exist "%SCRIPT_DIR%UUI4Windows\tools\wimlib\wimlib-imagex.exe" echo WARNI
 :: Set UUI_SKIP_VENTOY_FETCH=1 to skip (e.g. to pin a specific version by hand).
 if exist "!SCRIPT_DIR!fetch_ventoy.py" (
     echo Checking for the latest Ventoy...
-    py -3 "!SCRIPT_DIR!fetch_ventoy.py" --windows
+    py -3.12 "!SCRIPT_DIR!fetch_ventoy.py" --windows
 ) else echo WARNING: fetch_ventoy.py not found - using whatever Ventoy zip is already in UUI4Windows\tools.
 set "VENTOY_ZIP_FOUND="
 set "VENTOY_ZIP_COUNT=0"
@@ -190,7 +190,7 @@ if defined ICON_FLAG (
 
 :: --lto=no: link-time optimization makes the build slower for no difference
 :: you'd notice in a GUI app.
-py -3 -m nuitka ^
+py -3.12 -m nuitka ^
     --onefile ^
     --lto=no ^
     --enable-plugin=tk-inter ^
