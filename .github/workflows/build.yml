@@ -1,0 +1,85 @@
+# Builds UUI Py for Windows (single .exe), Linux and legacy Linux (older distros, glibc 2.17),
+# using the same build scripts as on a PC, and gathers them into one "release" download with a
+# SHA256SUMS file, ready to upload to pendrivelinux.com. Nothing is attached to GitHub releases:
+# the downloads live on pendrivelinux.com/universal-usb-installer-easy-as-1-2-3/.
+#
+# Runs on every change to main, on every version tag, and when started by hand
+# (Actions > build > Run workflow). Get the files from the run's Artifacts.
+name: build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Check that the py launcher finds Python 3.12
+        shell: cmd
+        run: py --list && py -3.12 -c "import sys, tkinter; print(sys.version)"
+      - name: Build (build-onefile.bat)
+        shell: cmd
+        # < NUL: the script's "pause" prompts return at once instead of waiting for a key.
+        run: call build-onefile.bat < NUL
+      - name: Check the .exe was made
+        shell: bash
+        run: ls -l uui_py-*.exe && mkdir -p out && mv uui_py-*.exe out/
+      - uses: actions/upload-artifact@v4
+        with: { name: windows, path: out/*, if-no-files-found: error }
+
+  linux:
+    runs-on: ubuntu-22.04          # older glibc, so the build runs on more Linux versions
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache the compiled Python + Tcl/Tk (.pybuild)
+        uses: actions/cache@v4
+        with:
+          path: .pybuild
+          key: pybuild-${{ runner.os }}-22.04-${{ hashFiles('build-onefile.sh') }}
+      - name: Build (build-onefile.sh)
+        run: bash build-onefile.sh
+      - name: Collect
+        run: |
+          ver=$(sed -n 's/^VERSION[[:space:]]*=[[:space:]]*"\([^"]*\)".*/\1/p' uui_py.py | head -n1)
+          mkdir -p out && cp "dist/uui_py-$ver" out/ && ls -l out
+      - uses: actions/upload-artifact@v4
+        with: { name: linux, path: out/*, if-no-files-found: error }
+
+  legacy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Cache the compiled Python + Tcl/Tk (.pybuild-manylinux)
+        uses: actions/cache@v4
+        with:
+          path: .pybuild-manylinux
+          key: pybuild-manylinux2014-${{ hashFiles('build-manylinux2014-inner.sh') }}
+      - name: Build (build-manylinux2014.sh, in the manylinux2014 container)
+        run: bash build-manylinux2014.sh
+      - name: Collect
+        run: |
+          ver=$(sed -n 's/^VERSION[[:space:]]*=[[:space:]]*"\([^"]*\)".*/\1/p' uui_py.py | head -n1)
+          mkdir -p out && cp "dist/uui_py-$ver-legacy" out/ && ls -l out
+      - uses: actions/upload-artifact@v4
+        with: { name: linux-legacy, path: out/*, if-no-files-found: error }
+
+  release:
+    # All builds in one download, with a SHA256SUMS that lists them.
+    needs: [windows, linux, legacy]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: release, merge-multiple: true }
+      - name: SHA256SUMS
+        run: cd release && sha256sum * > SHA256SUMS && cat SHA256SUMS && ls -l
+      - uses: actions/upload-artifact@v4
+        with: { name: release, path: release/* }

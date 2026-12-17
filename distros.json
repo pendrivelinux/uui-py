@@ -1,0 +1,1580 @@
+{
+  "version": "1.0.4.1",
+  "source": "yumi-distro-manager (shared with yumi_py 1.0.5; diffed byte-identical against Universal-USB-Installer-2.0.3.9.src/DistroList.nsh at UUI-Python port time)",
+  "categories": {
+    "Linux-ISOs": {
+      "label": "Linux",
+      "icon": "🐧",
+      "color": "#f59e42"
+    },
+    "Tiny-Distros": {
+      "label": "Tiny",
+      "icon": "🐾",
+      "color": "#6ee7b7"
+    },
+    "Anonymous-Browsers": {
+      "label": "Anon",
+      "icon": "🕵️",
+      "color": "#818cf8"
+    },
+    "AntiVirus-Utilities": {
+      "label": "Antivirus",
+      "icon": "🛡️",
+      "color": "#f87171"
+    },
+    "System-Tools": {
+      "label": "System",
+      "icon": "🔧",
+      "color": "#4f8ef7"
+    },
+    "Penetration-Testing": {
+      "label": "PenTest",
+      "icon": "💀",
+      "color": "#e879f9"
+    },
+    "Windows-Installers": {
+      "label": "Windows",
+      "icon": "🪟",
+      "color": "#38bdf8"
+    },
+    "Windows-PE": {
+      "label": "WinPE",
+      "icon": "🛠️",
+      "color": "#fb923c"
+    },
+    "Windows-On-VHD": {
+      "label": "VHD",
+      "icon": "💾",
+      "color": "#a3e635"
+    },
+    "Unlisted ISOs": {
+      "label": "Unlisted",
+      "icon": "📦",
+      "color": "#94a3b8"
+    }
+  },
+  "sections": [
+    {
+      "id": "Ubuntu",
+      "title": "--- Ubuntu ---"
+    },
+    {
+      "id": "Linux Mint",
+      "title": "--- Linux Mint ---"
+    },
+    {
+      "id": "Enterprise Linux",
+      "title": "--- Enterprise Linux ---"
+    },
+    {
+      "id": "ClearLinux",
+      "title": "--- ClearLinux ---"
+    },
+    {
+      "id": "Debian Live",
+      "title": "--- Debian Live ---"
+    },
+    {
+      "id": "Fedora",
+      "title": "--- Fedora ---"
+    },
+    {
+      "id": "OpenSUSE",
+      "title": "--- OpenSUSE ---"
+    },
+    {
+      "id": "Tiny Distros",
+      "title": "--- Tiny Distros ---"
+    },
+    {
+      "id": "Other Distros",
+      "title": "--- Other Distros ---"
+    },
+    {
+      "id": "Anonymous Browsers",
+      "title": "--- Anonymous Browsers ---"
+    },
+    {
+      "id": "Antivirus Tools",
+      "title": "--- Antivirus Tools ---"
+    },
+    {
+      "id": "System Tools",
+      "title": "--- System Tools ---"
+    },
+    {
+      "id": "Penetration Testing",
+      "title": "--- Penetration Testing ---"
+    },
+    {
+      "id": "Windows Installers",
+      "title": "--- Windows Installers ---"
+    },
+    {
+      "id": "Windows PE",
+      "title": "--- Windows PE ---"
+    },
+    {
+      "id": "Run Phoenix LiteOS X-Lite builds from VHD",
+      "title": "--- Run Phoenix LiteOS X-Lite builds from VHD ---"
+    },
+    {
+      "id": "Unlisted Bootable ISO/IMG files",
+      "title": "--- Unlisted Bootable ISO/IMG files ---"
+    }
+  ],
+  "distros": [
+    {
+      "name": "Ubuntu",
+      "pattern": "ubuntu-*.iso",
+      "dl": "https://www.ubuntu.com/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://ubuntu.com",
+      "official": "Ubuntu",
+      "section": "Ubuntu",
+      "description": "The world's most popular Linux desktop, with a polished GNOME interface and vast software library."
+    },
+    {
+      "name": "Ubuntu Server",
+      "pattern": "ubuntu-*-server-*.iso",
+      "dl": "https://www.ubuntu.com/download/server",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://ubuntu.com/server",
+      "official": "Ubuntu Server",
+      "section": "Ubuntu",
+      "description": "Ubuntu optimized for servers — headless, minimal, and built for cloud and on-prem deployments."
+    },
+    {
+      "name": "Kubuntu",
+      "pattern": "kubuntu-*.iso",
+      "dl": "https://kubuntu.org/getkubuntu/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://kubuntu.org/",
+      "official": "Kubuntu",
+      "section": "Ubuntu",
+      "description": "Ubuntu with the KDE Plasma desktop — feature-rich, highly customizable, and Windows-like in feel."
+    },
+    {
+      "name": "Lubuntu",
+      "pattern": "lubuntu-*.iso",
+      "dl": "https://lubuntu.net/downloads/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://lubuntu.net/",
+      "official": "Lubuntu",
+      "section": "Ubuntu",
+      "description": "Lightweight Ubuntu variant using LXQt — ideal for older hardware or users wanting a fast, minimal desktop."
+    },
+    {
+      "name": "Xubuntu",
+      "pattern": "xubuntu-*.iso",
+      "dl": "https://cdimage.ubuntu.com/xubuntu/releases/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://xubuntu.org",
+      "official": "Xubuntu",
+      "section": "Ubuntu",
+      "description": "Ubuntu with the XFCE desktop — a good balance of speed and usability for older or low-spec machines."
+    },
+    {
+      "name": "Ubuntu Budgie",
+      "pattern": "ubuntu-budgie-*.iso",
+      "dl": "https://ubuntubudgie.org/downloads",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://ubuntubudgie.org/",
+      "official": "Ubuntu Budgie",
+      "section": "Ubuntu",
+      "description": "Ubuntu with the Budgie desktop — elegant, modern, and beginner-friendly with macOS-like aesthetics."
+    },
+    {
+      "name": "Ubuntu Cinnamon",
+      "pattern": "ubuntucinnamon-*.iso",
+      "dl": "https://ubuntucinnamon.org/download/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://ubuntucinnamon.org/",
+      "official": "Ubuntu Cinnamon",
+      "section": "Ubuntu",
+      "description": "Ubuntu with Linux Mint's Cinnamon desktop — familiar Windows-style layout on Ubuntu's foundation."
+    },
+    {
+      "name": "Ubuntu Mate",
+      "pattern": "ubuntu-mate-*.iso",
+      "dl": "https://ubuntu-mate.org/download/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://ubuntu-mate.org/",
+      "official": "Ubuntu Mate",
+      "section": "Ubuntu",
+      "description": "Ubuntu with the MATE desktop — a classic, traditional desktop experience focused on simplicity."
+    },
+    {
+      "name": "Ubuntu Studio",
+      "pattern": "ubuntustudio-*.iso",
+      "dl": "https://ubuntustudio.org/download/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://ubuntustudio.org",
+      "official": "Ubuntu Studio",
+      "section": "Ubuntu",
+      "description": "Ubuntu configured for audio, video, and graphics production with real-time kernel and creative apps."
+    },
+    {
+      "name": "Ubuntu Unity",
+      "pattern": "ubuntu-unity-*.iso",
+      "dl": "https://ubuntuunity.org/downloads/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://ubuntuunity.org/",
+      "official": "Ubuntu Unity",
+      "section": "Ubuntu",
+      "description": "Ubuntu with Unity desktop restored — the original Ubuntu interface, refined and community-maintained."
+    },
+    {
+      "name": "Edubuntu",
+      "pattern": "edubuntu-*.iso",
+      "dl": "https://www.edubuntu.org/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.edubuntu.org/",
+      "official": "Edubuntu",
+      "section": "Ubuntu",
+      "description": "Ubuntu designed for education — includes tools and apps for students and teachers of all ages."
+    },
+    {
+      "name": "Linux Mint",
+      "pattern": "linuxmint-*.iso",
+      "dl": "https://www.linuxmint.com/download.php",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.linuxmint.com",
+      "official": "Linux Mint",
+      "section": "Linux Mint",
+      "description": "One of the most popular beginner-friendly distros — polished Cinnamon desktop, stable and easy to use."
+    },
+    {
+      "name": "Linux Mint Debian",
+      "pattern": "lmde-*.iso",
+      "dl": "https://www.linuxmint.com/download_lmde.php",
+      "persist": "live",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.linuxmint.com",
+      "official": "Linux Mint",
+      "section": "Linux Mint",
+      "description": "Linux Mint built on Debian instead of Ubuntu — more stable base with the same Mint experience."
+    },
+    {
+      "name": "CentOS",
+      "pattern": "CentOS*.iso",
+      "dl": "https://www.centos.org/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.centos.org",
+      "official": "CentOS",
+      "section": "Enterprise Linux",
+      "description": "Enterprise-grade RHEL-compatible Linux — stable, long-term support, popular for servers."
+    },
+    {
+      "name": "Rocky Linux",
+      "pattern": "Rocky-*.iso",
+      "dl": "https://rockylinux.org/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://rockylinux.org/",
+      "official": "Rocky Linux",
+      "section": "Enterprise Linux",
+      "description": "Community-driven RHEL rebuild, created after CentOS shifted focus — production-ready enterprise Linux."
+    },
+    {
+      "name": "AlmaLinux",
+      "pattern": "AlmaLinux-*.iso",
+      "dl": "https://almalinux.org/get-almalinux/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://almalinux.org/",
+      "official": "AlmaLinux",
+      "section": "Enterprise Linux",
+      "description": "RHEL-compatible community distro — a stable CentOS successor for enterprise and server workloads."
+    },
+    {
+      "name": "ClearLinux",
+      "pattern": "Clear*.iso",
+      "dl": "",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "",
+      "official": "Clear Linux",
+      "section": "ClearLinux",
+      "description": "Intel's performance-tuned Linux distribution. DISCONTINUED - Intel ended Clear Linux in July 2025 and clearlinux.org is offline; no official download source remains."
+    },
+    {
+      "name": "Debian Live",
+      "pattern": "debian-live-*.iso",
+      "dl": "https://cdimage.debian.org/cdimage/release/current-live/amd64/iso-hybrid/",
+      "persist": "live",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.debian.org",
+      "official": "Debian Live",
+      "section": "Debian Live",
+      "description": "The universal OS — rock-solid, community-driven, and the base for many other distributions."
+    },
+    {
+      "name": "Fedora",
+      "pattern": "Fedora-*-Live-*.iso",
+      "dl": "https://fedoraproject.org/workstation/download/",
+      "persist": "vtoycow",
+      "cat": "Linux-ISOs",
+      "hp": "https://fedoraproject.org",
+      "official": "Fedora",
+      "section": "Fedora",
+      "description": "Cutting-edge Red Hat-sponsored distro — ships the latest GNOME and open-source technologies first."
+    },
+    {
+      "name": "Fedora Server",
+      "pattern": "Fedora-Server-*.iso",
+      "dl": "https://fedoraproject.org/server/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://fedoraproject.org/server/",
+      "official": "Fedora Server",
+      "section": "Fedora",
+      "description": "Fedora optimized for server use — modular, containerized, with the latest server technologies."
+    },
+    {
+      "name": "OpenSUSE",
+      "pattern": "openSUSE*.iso",
+      "dl": "https://get.opensuse.org",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.opensuse.org/",
+      "official": "OpenSUSE",
+      "section": "OpenSUSE",
+      "description": "Reliable enterprise-grade Linux available in rolling (Tumbleweed) and stable (Leap) editions."
+    },
+    {
+      "name": "Puppy Linux",
+      "pattern": "*pup*.iso",
+      "dl": "https://puppylinux-woof-ce.github.io/index.html#download",
+      "persist": "NULL",
+      "cat": "Tiny-Distros",
+      "hp": "https://puppylinux-woof-ce.github.io/index.html",
+      "official": "Puppy Linux",
+      "section": "Tiny Distros",
+      "description": "Tiny but fully featured Linux that runs entirely in RAM — boots fast on any hardware."
+    },
+    {
+      "name": "Vanilla dPup",
+      "pattern": "*pup*.iso",
+      "dl": "https://vanilla-dpup.github.io/",
+      "persist": "NULL",
+      "cat": "Tiny-Distros",
+      "hp": "https://vanilla-dpup.github.io/",
+      "official": "Vanilla dPup",
+      "section": "Tiny Distros",
+      "description": "Minimal Puppy Linux variant — barebones Puppy for users who want to build their own setup."
+    },
+    {
+      "name": "Puppy Arcade",
+      "pattern": "slacko_arcade*.iso",
+      "dl": "https://archive.org/download/Puppy_Linux_Puppy_Arcade/slacko_arcade.iso",
+      "persist": "NULL",
+      "cat": "Tiny-Distros",
+      "hp": "",
+      "official": "",
+      "section": "Tiny Distros",
+      "description": "Puppy Linux variant optimized for retro gaming with emulators pre-installed."
+    },
+    {
+      "name": "Slacko Puppy",
+      "pattern": "*slacko*.iso",
+      "dl": "https://forum.puppylinux.com/viewtopic.php?t=192",
+      "persist": "NULL",
+      "cat": "Tiny-Distros",
+      "hp": "https://forum.puppylinux.com/viewtopic.php?t=192",
+      "official": "Slacko Puppy",
+      "section": "Tiny Distros",
+      "description": "Puppy Linux built on Slackware packages — compatible with the vast Slackware software library."
+    },
+    {
+      "name": "SLAX (Tiny Slackware Based Distro)",
+      "pattern": "slax*.iso",
+      "dl": "https://slax.org/download-slax.php?a=64bit&b=Slackware",
+      "persist": "NULL",
+      "cat": "Tiny-Distros",
+      "hp": "https://slax.org",
+      "official": "SLAX",
+      "section": "Tiny Distros",
+      "description": "Modular pocket-sized Slackware-based live Linux — easy to customize with downloadable modules."
+    },
+    {
+      "name": "Slitaz (Another Tiny Distro)",
+      "pattern": "slitaz*.iso",
+      "dl": "https://www.slitaz.org/en/get/",
+      "persist": "NULL",
+      "cat": "Tiny-Distros",
+      "hp": "https://www.slitaz.org",
+      "official": "SliTaZ",
+      "section": "Tiny Distros",
+      "description": "Extremely compact distro (under 50MB) that boots entirely into RAM — surprisingly capable."
+    },
+    {
+      "name": "TinyCore",
+      "pattern": "*Core*.iso",
+      "dl": "http://tinycorelinux.net/downloads.html",
+      "persist": "NULL",
+      "cat": "Tiny-Distros",
+      "hp": "http://tinycorelinux.net",
+      "official": "TinyCore",
+      "section": "Tiny Distros",
+      "description": "The smallest functional Linux distro — a 15MB base that downloads additional components on demand."
+    },
+    {
+      "name": "Academix",
+      "pattern": "academix*.iso",
+      "dl": "https://sourceforge.net/projects/academix/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/academix/",
+      "official": "Academix",
+      "section": "Other Distros",
+      "description": "Debian-based distro designed for students and academics with educational software pre-installed."
+    },
+    {
+      "name": "Aerynos",
+      "pattern": "aeryn*.iso",
+      "dl": "https://aerynos.com/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://aerynos.com/",
+      "official": "Aerynos",
+      "section": "Other Distros",
+      "description": "Lightweight Ubuntu-based distro focused on speed and a clean out-of-the-box experience."
+    },
+    {
+      "name": "Alpine Linux",
+      "pattern": "alpine-*.iso",
+      "dl": "https://alpinelinux.org/downloads/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://alpinelinux.org/",
+      "official": "Alpine Linux",
+      "section": "Other Distros",
+      "description": "Small, security-minded Linux built on musl and BusyBox — popular for servers, containers and rescue work."
+    },
+    {
+      "name": "AmogOS",
+      "pattern": "amog*.iso",
+      "dl": "https://github.com/Amog-OS/AmogOS",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://github.com/Amog-OS/AmogOS",
+      "official": "AmogOS",
+      "section": "Other Distros",
+      "description": "A fun, meme-inspired lightweight Linux distro based on Ubuntu."
+    },
+    {
+      "name": "AntiX",
+      "pattern": "antiX*.iso",
+      "dl": "https://sourceforge.net/projects/antix-linux/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/antix-linux/",
+      "official": "AntiX",
+      "section": "Other Distros",
+      "description": "Extremely lightweight systemd-free distro — runs well on very old hardware, based on Debian."
+    },
+    {
+      "name": "Archbang",
+      "pattern": "archbang*.iso",
+      "dl": "https://sourceforge.net/projects/archbang/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/archbang/",
+      "official": "Archbang",
+      "section": "Other Distros",
+      "description": "Minimal Arch Linux with Openbox — fast, lightweight, and designed for experienced users."
+    },
+    {
+      "name": "Archlinux",
+      "pattern": "archlinux*.iso",
+      "dl": "https://archlinux.org/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://archlinux.org",
+      "official": "Archlinux",
+      "section": "Other Distros",
+      "description": "The ultimate DIY Linux distro — minimal base, rolling release, you build it exactly how you want."
+    },
+    {
+      "name": "Bluestar Linux",
+      "pattern": "bluestar*.iso",
+      "dl": "https://sourceforge.net/projects/bluestarlinux/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/bluestarlinux/",
+      "official": "Bluestar",
+      "section": "Other Distros",
+      "description": "Arch-based distro with a beautiful KDE setup and multimedia tools pre-configured."
+    },
+    {
+      "name": "Bodhi",
+      "pattern": "bodhi*.iso",
+      "dl": "https://sourceforge.net/projects/bodhilinux/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/bodhilinux/",
+      "official": "Bodhi",
+      "section": "Other Distros",
+      "description": "Minimalist Ubuntu-based distro using the Moksha/Enlightenment desktop — very light on resources."
+    },
+    {
+      "name": "CAELinux (Computer Aided Engineering)",
+      "pattern": "caelinux*.iso",
+      "dl": "https://sourceforge.net/projects/caelinux/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/caelinux/",
+      "official": "CAELinux",
+      "section": "Other Distros",
+      "description": "Ubuntu-based live distro preloaded with open-source CAE and FEA engineering tools."
+    },
+    {
+      "name": "CachyOS",
+      "pattern": "cachyos*.iso;CachyOS*.iso",
+      "dl": "https://cachyos.org/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://cachyos.org/",
+      "official": "CachyOS",
+      "section": "Other Distros",
+      "description": "Performance-optimized Arch-based distro with custom kernels tuned for modern hardware."
+    },
+    {
+      "name": "Calculate Linux Desktop",
+      "pattern": "cld*.iso",
+      "dl": "https://wiki.calculate-linux.org/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.calculate-linux.org/",
+      "official": "Calculate Linux",
+      "section": "Other Distros",
+      "description": "Gentoo-based distro with a focus on corporate and home desktop use — KDE and XFCE editions."
+    },
+    {
+      "name": "Cub Linux",
+      "pattern": "CubLinux*.iso",
+      "dl": "https://sourceforge.net/projects/cublinux/files/latest/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/cublinux/",
+      "official": "CubLinux",
+      "section": "Other Distros",
+      "description": "Chromium OS-inspired lightweight distro built on Ubuntu for a simple, web-centric experience."
+    },
+    {
+      "name": "Deepin",
+      "pattern": "deepin*.iso",
+      "dl": "https://sourceforge.net/projects/deepin/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/deepin/",
+      "official": "Deepin",
+      "section": "Other Distros",
+      "description": "Visually stunning Chinese-developed distro with its own elegant desktop environment."
+    },
+    {
+      "name": "Elementary OS",
+      "pattern": "elementa*.iso",
+      "dl": "https://elementary.io",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://elementary.io",
+      "official": "Elementary OS",
+      "section": "Other Distros",
+      "description": "macOS-inspired Ubuntu-based distro with a clean Pantheon desktop and curated app store."
+    },
+    {
+      "name": "Endeavour OS",
+      "pattern": "endeavour*.iso",
+      "dl": "https://github.com/endeavouros-team/ISO/releases/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://endeavouros.com/",
+      "official": "Endeavour OS",
+      "section": "Other Distros",
+      "description": "Arch-based distro with a friendly installer — Arch made accessible without hand-holding."
+    },
+    {
+      "name": "Feren OS",
+      "pattern": "Feren*.iso",
+      "dl": "https://sourceforge.net/projects/ferenoslinux/files/latest/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/ferenoslinux/",
+      "official": "Feren OS",
+      "section": "Other Distros",
+      "description": "Ubuntu/Mint-based distro with a Windows-like layout — designed for easy migration from Windows."
+    },
+    {
+      "name": "Fyde OS",
+      "pattern": "Fyde*.img",
+      "dl": "https://fydeos.io/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://fydeos.io/",
+      "official": "Fyde OS",
+      "section": "Other Distros",
+      "description": "Chromium OS-based distro bringing a Chrome-centric experience to any PC."
+    },
+    {
+      "name": "Garuda Linux",
+      "pattern": "garuda*.iso;Garuda*.iso",
+      "dl": "https://garudalinux.org/editions",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://garudalinux.org/",
+      "official": "Garuda Linux",
+      "section": "Other Distros",
+      "description": "Arch-based distro with a stunning KDE setup, gaming focus, and performance tweaks out of the box."
+    },
+    {
+      "name": "KDE Neon",
+      "pattern": "neon*.iso",
+      "dl": "https://neon.kde.org/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://neon.kde.org/",
+      "official": "KDE Neon",
+      "section": "Other Distros",
+      "description": "Ubuntu base with the very latest KDE Plasma — the freshest KDE experience available."
+    },
+    {
+      "name": "KNOPPIX",
+      "pattern": "KNOPPIX*.iso",
+      "dl": "https://www.knopper.net/knoppix-mirrors/index-en.html",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://knopper.net",
+      "official": "KNOPPIX",
+      "section": "Other Distros",
+      "description": "Pioneering Debian-based live CD — famous for hardware detection and system rescue capabilities."
+    },
+    {
+      "name": "KXStudio",
+      "pattern": "KXStudio*.iso",
+      "dl": "https://sourceforge.net/projects/kxstudio/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/kxstudio/",
+      "official": "KXStudio",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro tailored for professional audio production with a full DAW suite."
+    },
+    {
+      "name": "LinuxFX",
+      "pattern": "linuxfx*.iso",
+      "dl": "https://sourceforge.net/projects/linuxfxdevil/files/latest/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/linuxfxdevil/",
+      "official": "LinuxFX",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro designed to look and feel like Windows 11 for easy migration."
+    },
+    {
+      "name": "Linux Kid X",
+      "pattern": "linuxKidX*.iso",
+      "dl": "https://sourceforge.net/projects/linuxkidx/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/linuxkidx/",
+      "official": "Linux Kid X",
+      "section": "Other Distros",
+      "description": "Lightweight Linux designed specifically for children — safe, simple, and educational."
+    },
+    {
+      "name": "Linux Lite",
+      "pattern": "linux-lite*.iso",
+      "dl": "https://www.linuxliteos.com/download.php",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.linuxliteos.com/",
+      "official": "Linux Lite",
+      "section": "Other Distros",
+      "description": "Windows-like Ubuntu-based distro ideal for users switching from Windows on older hardware."
+    },
+    {
+      "name": "LXLE Desktop",
+      "pattern": "lxle*.iso",
+      "dl": "https://sourceforge.net/projects/lxle/files/latest/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/lxle/",
+      "official": "LXLE Desktop",
+      "section": "Other Distros",
+      "description": "Ubuntu LTS with LXDE desktop — lightweight and revives older PCs with a clean interface."
+    },
+    {
+      "name": "Manjaro",
+      "pattern": "manjaro*.iso;Manjaro*.iso",
+      "dl": "https://manjaro.org/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://manjaro.org",
+      "official": "Manjaro",
+      "section": "Other Distros",
+      "description": "User-friendly Arch-based distro — rolling release with polished KDE, GNOME, or XFCE desktops."
+    },
+    {
+      "name": "mintyMac",
+      "pattern": "minty*.iso",
+      "dl": "http://sourceforge.net/projects/mintymacpremium/files/latest/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "http://sourceforge.net/projects/mintymacpremium/",
+      "official": "MintyMac",
+      "section": "Other Distros",
+      "description": "Linux Mint restyled to look like macOS — familiar aesthetics for Mac users switching to Linux."
+    },
+    {
+      "name": "MX Linux",
+      "pattern": "MX*.iso",
+      "dl": "https://sourceforge.net/projects/mx-linux/files/latest/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/mx-linux/",
+      "official": "MX Linux",
+      "section": "Other Distros",
+      "description": "Debian-based mid-weight distro — consistently ranked one of the most popular Linux distros worldwide."
+    },
+    {
+      "name": "Netrunner",
+      "pattern": "netrunner*.iso",
+      "dl": "https://www.netrunner.com/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.netrunner-os.com",
+      "official": "Netrunner",
+      "section": "Other Distros",
+      "description": "KDE-focused Debian/Manjaro-based distro with multimedia tools and a polished out-of-box setup."
+    },
+    {
+      "name": "NixOS",
+      "pattern": "nixos-*.iso",
+      "dl": "https://nixos.org/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://nixos.org/",
+      "official": "NixOS",
+      "section": "Other Distros",
+      "description": "Unique declarative Linux distro — the entire system is configured from a single reproducible file."
+    },
+    {
+      "name": "Nobara Linux",
+      "pattern": "Nobara-*.iso",
+      "dl": "https://nobaraproject.org/download.html",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://nobaraproject.org/",
+      "official": "Nobara Linux",
+      "section": "Other Distros",
+      "description": "Fedora-based gaming-optimized distro by the GloriousEggroll team — great Steam/Proton support."
+    },
+    {
+      "name": "OpenMandriva",
+      "pattern": "openMandriva*.iso",
+      "dl": "https://sourceforge.net/projects/openmandriva/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/openmandriva/",
+      "official": "OpenMandriva",
+      "section": "Other Distros",
+      "description": "RPM-based rolling distro with a modern KDE desktop — fast and community-driven."
+    },
+    {
+      "name": "OSGeo Live",
+      "pattern": "osgeo-live*.iso",
+      "dl": "https://sourceforge.net/projects/osgeo-live/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "http://sourceforge.net/projects/osgeo-live/",
+      "official": "OSGeo Live",
+      "section": "Other Distros",
+      "description": "Lubuntu-based live distro pre-loaded with 50+ open-source geospatial and GIS applications."
+    },
+    {
+      "name": "ParrotOS",
+      "pattern": "parrot*.iso",
+      "dl": "https://www.parrotsec.org/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.parrotsec.org",
+      "official": "ParrotOS",
+      "section": "Other Distros",
+      "description": "Debian-based security and privacy-focused distro — great for pentesting and anonymous browsing."
+    },
+    {
+      "name": "PCLinuxOS",
+      "pattern": "pclinuxos*.iso",
+      "dl": "https://www.pclinuxos.com",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.pclinuxos.com",
+      "official": "PCLinuxOS",
+      "section": "Other Distros",
+      "description": "RPM-based rolling distro with KDE — beginner-friendly and community-maintained."
+    },
+    {
+      "name": "Peach OSI",
+      "pattern": "PeachOSI*.iso",
+      "dl": "https://www.peachosi.com",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.peachosi.com",
+      "official": "Peach OSI",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro with a macOS-inspired interface — clean and polished for everyday use."
+    },
+    {
+      "name": "Pear Linux",
+      "pattern": "pearlinux*.iso",
+      "dl": "https://sourceforge.net/projects/pearoslinux/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/pearoslinux/",
+      "official": "Pear Linux",
+      "section": "Other Distros",
+      "description": "macOS-inspired Ubuntu-based distro with a dock-centric desktop experience."
+    },
+    {
+      "name": "Peppermint",
+      "pattern": "Peppermint*.iso",
+      "dl": "https://sourceforge.net/projects/peppermintos/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://peppermintos.com",
+      "official": "Peppermint",
+      "section": "Other Distros",
+      "description": "Lightweight Ubuntu/Debian hybrid with XFCE — fast boot, minimal RAM usage, web-app integration."
+    },
+    {
+      "name": "Pinguy OS",
+      "pattern": "Pinguy*.iso",
+      "dl": "https://sourceforge.net/projects/pinguy-os/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/pinguy-os/",
+      "official": "Pinguy",
+      "section": "Other Distros",
+      "description": "Feature-rich Ubuntu-based distro with GNOME Shell — everything pre-configured for new users."
+    },
+    {
+      "name": "Porteus",
+      "pattern": "porteus*.iso",
+      "dl": "http://porteus.org/porteus-mirrors.html",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "http://porteus.org/",
+      "official": "Porteus",
+      "section": "Other Distros",
+      "description": "Tiny, fast, modular Slackware-based live distro — runs entirely from RAM."
+    },
+    {
+      "name": "POP!_OS",
+      "pattern": "Pop*.iso",
+      "dl": "https://pop.system76.com/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://pop.system76.com/",
+      "official": "POP!_OS",
+      "section": "Other Distros",
+      "description": "System76's Ubuntu-based distro with a tiled GNOME setup — popular for developers and gamers."
+    },
+    {
+      "name": "Proxmox",
+      "pattern": "Proxmox*.iso",
+      "dl": "https://www.proxmox.com/downloads",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.proxmox.com",
+      "official": "Proxmox",
+      "section": "Other Distros",
+      "description": "Debian-based bare-metal hypervisor platform for running VMs and containers in production."
+    },
+    {
+      "name": "Q4OS",
+      "pattern": "q4os*.iso",
+      "dl": "https://sourceforge.net/projects/q4os/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/q4os/",
+      "official": "Q4OS",
+      "section": "Other Distros",
+      "description": "Lightweight Trinity/KDE-based distro optimized for older hardware and Windows XP/7 migrants."
+    },
+    {
+      "name": "Raspberry Pi Desktop",
+      "pattern": "*ras*.iso",
+      "dl": "https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-desktop",
+      "persist": "live",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-desktop",
+      "official": "Raspberry Pi",
+      "section": "Other Distros",
+      "description": "Official Raspberry Pi OS adapted for x86 PCs — great for education and retro hardware."
+    },
+    {
+      "name": "Skywave",
+      "pattern": "skywave*.iso",
+      "dl": "https://sourceforge.net/projects/skywavelinux/files/latest/download",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/skywavelinux/",
+      "official": "Skywave Linux",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro designed for software-defined radio enthusiasts with SDR tools pre-installed."
+    },
+    {
+      "name": "LuninuX OS",
+      "pattern": "LuninuxOS*Desktop*.iso",
+      "dl": "https://sourceforge.net/projects/luninuxos/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/luninuxos/",
+      "official": "LuninuX OS",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro with a macOS-like interface — visually polished and user-friendly."
+    },
+    {
+      "name": "Solus",
+      "pattern": "Solus*.iso",
+      "dl": "https://getsol.us/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://getsol.us/",
+      "official": "Solus",
+      "section": "Other Distros",
+      "description": "Independent rolling distro with the Budgie desktop — built from scratch, not based on Ubuntu or Debian."
+    },
+    {
+      "name": "SolydX",
+      "pattern": "solydx*.iso",
+      "dl": "https://solydxk.com/downloads.php",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://solydxk.com",
+      "official": "SolydX Linux",
+      "section": "Other Distros",
+      "description": "Debian-based distro with XFCE — stable, simple, and designed for home and small business use."
+    },
+    {
+      "name": "Sparky Linux",
+      "pattern": "sparkylinux*.iso",
+      "dl": "https://sourceforge.net/projects/sparkylinux/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "http://sourceforge.net/projects/sparkylinux/",
+      "official": "Sparky Linux",
+      "section": "Other Distros",
+      "description": "Lightweight Debian-based distro available in multiple desktop editions — fast and practical."
+    },
+    {
+      "name": "Sugar on a Stick",
+      "pattern": "Fedora-Live-SoaS*.iso",
+      "dl": "https://wiki.sugarlabs.org/go/Sugar_on_a_Stick",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://wiki.sugarlabs.org/go/Sugar_on_a_Stick",
+      "official": "Sugar On A Stick",
+      "section": "Other Distros",
+      "description": "Fedora-based educational platform from the One Laptop Per Child project — designed for children."
+    },
+    {
+      "name": "Terralinux",
+      "pattern": "Terra*.iso",
+      "dl": "https://sourceforge.net/projects/terralinuxos/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "http://sourceforge.net/projects/terralinuxos/",
+      "official": "Terralinux",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro with a focus on ease of use for Linux newcomers."
+    },
+    {
+      "name": "TrueNAS",
+      "pattern": "Truenas*.iso",
+      "dl": "https://www.truenas.com/download-truenas-community-edition/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://www.truenas.com/truenas-community-edition/",
+      "official": "TrueNAS",
+      "section": "Other Distros",
+      "description": "FreeBSD/Linux-based NAS operating system — the leading open-source network-attached storage platform."
+    },
+    {
+      "name": "Uberstudent",
+      "pattern": "uberstudent*.iso",
+      "dl": "https://sourceforge.net/projects/uberstudent/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/uberstudent/",
+      "official": "Uberstudent",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro loaded with academic and productivity software for students."
+    },
+    {
+      "name": "Ultimate Edition",
+      "pattern": "ultimate-edition*.iso",
+      "dl": "https://sourceforge.net/projects/ultimateedition/files/latest/download",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://sourceforge.net/projects/ultimateedition/",
+      "official": "Ultimate Edition",
+      "section": "Other Distros",
+      "description": "Feature-packed Ubuntu-based distro — everything pre-installed for desktop and multimedia use."
+    },
+    {
+      "name": "VOID Linux",
+      "pattern": "void-live*.iso",
+      "dl": "https://voidlinux.org/download/",
+      "persist": "NULL",
+      "cat": "Linux-ISOs",
+      "hp": "https://voidlinux.org",
+      "official": "VOID Linux",
+      "section": "Other Distros",
+      "description": "Independent rolling distro using runit init and xbps package manager — lean and fast."
+    },
+    {
+      "name": "Zorin OS",
+      "pattern": "zorin*.iso",
+      "dl": "https://zorinos.com/download/",
+      "persist": "casper",
+      "cat": "Linux-ISOs",
+      "hp": "https://zorin-os.com/",
+      "official": "Zorin OS",
+      "section": "Other Distros",
+      "description": "Ubuntu-based distro with a Windows-like interface — the easiest path from Windows to Linux."
+    },
+    {
+      "name": "JustBrowsing",
+      "pattern": "justbrowsing64*.iso",
+      "dl": "https://sourceforge.net/projects/justbrowsing/files/latest/download",
+      "persist": "NULL",
+      "cat": "Anonymous-Browsers",
+      "hp": "https://sourceforge.net/projects/justbrowsing/",
+      "official": "JustBrowsing",
+      "section": "Anonymous Browsers",
+      "description": "Minimal live distro that boots straight into a browser — leaves no trace on the host machine."
+    },
+    {
+      "name": "Kodachi (Anonymous Browsing)",
+      "pattern": "kodachi*.iso",
+      "dl": "https://sourceforge.net/projects/linuxkodachi/files/latest/download",
+      "persist": "NULL",
+      "cat": "Anonymous-Browsers",
+      "hp": "https://www.digi77.com/linux-kodachi/",
+      "official": "Kodachi",
+      "section": "Anonymous Browsers",
+      "description": "Debian-based privacy distro routing all traffic through VPN and Tor — leaves no trace."
+    },
+    {
+      "name": "Tails (Anonymous Browsing)",
+      "pattern": "tails*.img",
+      "dl": "https://tails.net/install/download/index.en.html",
+      "persist": "NULL",
+      "cat": "Anonymous-Browsers",
+      "hp": "https://tails.net/",
+      "official": "Tails",
+      "section": "Anonymous Browsers",
+      "description": "Security-focused amnesic live OS endorsed by Edward Snowden — routes all traffic through Tor."
+    },
+    {
+      "name": "Antivirus Live CD (Virus Scanner)",
+      "pattern": "AntivirusLiveCD*.iso",
+      "dl": "http://sourceforge.net/projects/antiviruslivecd/files/latest/download",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "https://sourceforge.net/projects/antiviruslivecd/",
+      "official": "Antivirus Live CD",
+      "section": "Antivirus Tools",
+      "description": "Debian-based live CD for scanning and cleaning Windows malware from an offline environment."
+    },
+    {
+      "name": "AOSS (Malware Scanner)",
+      "pattern": "AOSS.iso",
+      "dl": "",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "",
+      "official": "AOSS",
+      "section": "Antivirus Tools",
+      "description": "Lightweight live CD for offline malware scanning of Windows systems. DISCONTINUED - PC Tools (Symantec) shut down in 2013; no official download source remains."
+    },
+    {
+      "name": "AVIRA AntiVir Rescue CD (Virus Scanner)",
+      "pattern": "*escue-system.iso",
+      "dl": "https://www.avira.com/en/downloads#tab_a3_0",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "https://www.avira.com/",
+      "official": "Avira",
+      "section": "Antivirus Tools",
+      "description": "AVIRA-powered live rescue CD for scanning and disinfecting infected Windows installations."
+    },
+    {
+      "name": "Dr.Web LiveDisk",
+      "pattern": "drweb-livedisk*.iso",
+      "dl": "https://download.geo.drweb.com/pub/drweb/livedisk/drweb-livedisk-900-cd.iso",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "https://free.drweb.com/aid_admin/",
+      "official": "Dr.Web",
+      "section": "Antivirus Tools",
+      "description": "Dr.Web antivirus live environment for scanning and recovering malware-infected systems."
+    },
+    {
+      "name": "Desinfec't 2013",
+      "pattern": "desinfect*.iso",
+      "dl": "NONE",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "",
+      "official": "",
+      "section": "Antivirus Tools",
+      "description": "German computer magazine c't's multi-engine antivirus live CD for thorough system cleaning."
+    },
+    {
+      "name": "ESET SysRescue Live",
+      "pattern": "eset*.iso",
+      "dl": "https://www.eset.com/la/support/sysrescue/",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "https://www.eset.com/la/support/sysrescue/",
+      "official": "ESET SysRecue Live",
+      "section": "Antivirus Tools",
+      "description": "ESET-powered live antivirus CD for cleaning malware from unbootable or infected systems."
+    },
+    {
+      "name": "F-Secure Rescue CD",
+      "pattern": "rescue-cd*.iso",
+      "dl": "https://www.f-secure.com/en_EMEA-Labs/security-threats/tools/rescue-cd/",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "https://www.f-secure.com/en_EMEA-Labs/security-threats/tools/rescue-cd/",
+      "official": "F-Secure Rescue CD",
+      "section": "Antivirus Tools",
+      "description": "F-Secure's bootable antivirus environment for removing stubborn malware offline."
+    },
+    {
+      "name": "GDATA Rescue CD",
+      "pattern": "G*.iso",
+      "dl": "https://secure.gd/dl-int-bootcd",
+      "persist": "NULL",
+      "cat": "AntiVirus-Utilities",
+      "hp": "https://www.gdatasoftware.com",
+      "official": "GDATA",
+      "section": "Antivirus Tools",
+      "description": "G DATA's live antivirus environment for disinfecting Windows systems that can't boot."
+    },
+    {
+      "name": "Kaspersky Rescue Disk (Antivirus Scanner)",
+      "pattern": "krd.iso",
+      "dl": "https://support.kaspersky.com/viruses/rescuedisk",
+      "persist": "casper",
+      "cat": "AntiVirus-Utilities",
+      "hp": "https://support.kaspersky.com/viruses/rescuedisk",
+      "official": "Kaspersky",
+      "section": "Antivirus Tools",
+      "description": "Kaspersky's live rescue disk for removing deeply embedded rootkits and malware offline."
+    },
+    {
+      "name": "Acronis True Image",
+      "pattern": "Acronis*.iso",
+      "dl": "NONE",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.acronis.com",
+      "official": "Acronis True-Image",
+      "section": "System Tools",
+      "description": "Industry-standard disk imaging and backup solution — create full system backups and restore them."
+    },
+    {
+      "name": "Boot Repair Disk",
+      "pattern": "boot-repair*.iso",
+      "dl": "https://sourceforge.net/projects/boot-repair-cd/files/boot-repair-disk-64bit.iso/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/boot-repair-cd/",
+      "official": "Boot Repair Disk",
+      "section": "System Tools",
+      "description": "Ubuntu-based live CD for automatically diagnosing and repairing broken bootloaders."
+    },
+    {
+      "name": "Clonezilla (Backup + Clone Tool)",
+      "pattern": "clonezilla*.iso",
+      "dl": "https://sourceforge.net/projects/clonezilla/files/latest/download",
+      "persist": "live",
+      "cat": "System-Tools",
+      "hp": "https://clonezilla.org",
+      "official": "Clonezilla",
+      "section": "System Tools",
+      "description": "Powerful open-source disk imaging and cloning tool — bare-metal backup and restore."
+    },
+    {
+      "name": "DBAN (Hard Drive Nuker)",
+      "pattern": "dban*.iso",
+      "dl": "https://sourceforge.net/projects/dban/files/latest/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/dban/",
+      "official": "DBAN",
+      "section": "System Tools",
+      "description": "Boots and securely wipes hard drives using multiple military-grade overwrite standards."
+    },
+    {
+      "name": "DRBL (Diskless Remote Boot in Linux)",
+      "pattern": "drbl-live*.iso",
+      "dl": "https://sourceforge.net/projects/drbl/files/latest/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/drbl/",
+      "official": "DRBL",
+      "section": "System Tools",
+      "description": "Network boot server tool for deploying Linux to diskless clients across a LAN."
+    },
+    {
+      "name": "EASEUS Disk Copy (Disk Cloning Tool)",
+      "pattern": "Disk*.iso",
+      "dl": "https://download.easeus.com/free/EaseUS_DiskCopy_Home.exe",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.easeus.com",
+      "official": "EASEUS Disk Copy",
+      "section": "System Tools",
+      "description": "Sector-by-sector disk and partition cloning tool for migrating or backing up drives."
+    },
+    {
+      "name": "Finnix x86/64- BIOS ONLY",
+      "pattern": "finnix*.iso",
+      "dl": "https://www.finnix.org/Download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.finnix.org/",
+      "official": "Finnix",
+      "section": "System Tools",
+      "description": "Tiny Debian-based sysadmin live CD — fast boot, minimal footprint, reliable tools."
+    },
+    {
+      "name": "GParted (Partition Tool)",
+      "pattern": "gparted-live*.iso",
+      "dl": "https://sourceforge.net/projects/gparted/files/latest/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/gparted/",
+      "official": "gParted",
+      "section": "System Tools",
+      "description": "The go-to graphical partition editor — resize, create, delete, and format disk partitions."
+    },
+    {
+      "name": "G4L (Ghost For Linux)",
+      "pattern": "g4l*.iso",
+      "dl": "https://sourceforge.net/projects/g4l/files/latest/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/g4l/",
+      "official": "G4L",
+      "section": "System Tools",
+      "description": "Open-source disk imaging tool similar to Norton Ghost — supports network and local backups."
+    },
+    {
+      "name": "GRML (system rescue)",
+      "pattern": "grml*.iso",
+      "dl": "https://grml.org/download/",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://grml.org",
+      "official": "GRML",
+      "section": "System Tools",
+      "description": "Debian-based live system for system administrators — packed with rescue and diagnostic tools."
+    },
+    {
+      "name": "Memtest86 (Memory Testing Tool)",
+      "pattern": "memtest86-usb.zip",
+      "dl": "https://www.memtest86.com/download.htm",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.memtest86.com/",
+      "official": "Memtest86",
+      "section": "System Tools",
+      "description": "Industry-standard RAM testing tool — runs independently of the OS to detect memory errors."
+    },
+    {
+      "name": "Memtest86+ (Memory Testing Tool)",
+      "pattern": "mt86*.zip",
+      "dl": "https://www.memtest.org/",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.memtest.org",
+      "official": "Memtest86+",
+      "section": "System Tools",
+      "description": "Open-source fork of Memtest86 — comprehensive RAM diagnostics that run before the OS loads."
+    },
+    {
+      "name": "Ophcrack (Password Finder)",
+      "pattern": "ophcrack*.iso",
+      "dl": "https://sourceforge.net/projects/ophcrack/files/ophcrack-livecd/3.6.0/",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/ophcrack/",
+      "official": "Ophcrack",
+      "section": "System Tools",
+      "description": "Live CD that cracks Windows passwords using rainbow tables — useful for account recovery."
+    },
+    {
+      "name": "Redo Backup And Recovery (Recovery Tool)",
+      "pattern": "redo*.iso",
+      "dl": "https://sourceforge.net/projects/redobackup/files/latest/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/redobackup/",
+      "official": "RedoBackup",
+      "section": "System Tools",
+      "description": "Simple graphical live CD for backing up and restoring entire disks or partitions."
+    },
+    {
+      "name": "Rescatux (Boot Repair)",
+      "pattern": "rescatux*.iso",
+      "dl": "https://sourceforge.net/projects/rescatux/files/latest/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.supergrubdisk.org/rescatux/",
+      "official": "Rescatux",
+      "section": "System Tools",
+      "description": "Debian-based rescue live CD with automated boot repair scripts for GRUB and Windows bootloaders."
+    },
+    {
+      "name": "Rescuezilla (Backup + Clone Tool)",
+      "pattern": "rescuezilla*.iso",
+      "dl": "https://rescuezilla.com/download.html",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://rescuezilla.com",
+      "official": "Rescuezilla",
+      "section": "System Tools",
+      "description": "User-friendly open-source disk imaging tool compatible with Clonezilla images."
+    },
+    {
+      "name": "Rip Linux (Recovery Distro) - BIOS ONLY",
+      "pattern": "RIPLinuX*.iso",
+      "dl": "https://sourceforge.net/projects/riplinuxmeta4s/files/latest/download",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://sourceforge.net/projects/riplinuxmeta4s/",
+      "official": "RIP Linux",
+      "section": "System Tools",
+      "description": "Tiny recovery distro with tools for data recovery, partition repair, and system rescue."
+    },
+    {
+      "name": "SystemRescue",
+      "pattern": "systemrescue-*.iso;systemres*.iso",
+      "dl": "https://www.system-rescue.org/Download/",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.system-rescue.org/",
+      "official": "SystemRescue",
+      "section": "System Tools",
+      "description": "Arch-based live system for repairing unbootable systems, recovering data, and disk management."
+    },
+    {
+      "name": "Trinity Rescue Kit - BIOS ONLY",
+      "pattern": "trinity-rescue-kit*.iso",
+      "dl": "https://trinityhome.org/trinity_rescue_kit_download/",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://trinityhome.org",
+      "official": "TRK",
+      "section": "System Tools",
+      "description": "Linux live CD focused on Windows recovery — virus scanning, password reset, file recovery."
+    },
+    {
+      "name": "Ultimate Boot CD (Diagnostics Tools) - BIOS ONLY",
+      "pattern": "ubcd5*.iso",
+      "dl": "https://www.ultimatebootcd.com/download.html",
+      "persist": "NULL",
+      "cat": "System-Tools",
+      "hp": "https://www.ultimatebootcd.com",
+      "official": "Ultimate Boot CD",
+      "section": "System Tools",
+      "description": "Collection of free diagnostic tools for CPU, memory, storage, and system testing."
+    },
+    {
+      "name": "BackBox (Penetration Testing)",
+      "pattern": "backbox*.iso",
+      "dl": "https://www.backbox.org/download/",
+      "persist": "NULL",
+      "cat": "Penetration-Testing",
+      "hp": "https://linux.backbox.org/",
+      "official": "BackBox",
+      "section": "Penetration Testing",
+      "description": "Ubuntu-based security distro with a curated set of penetration testing and forensics tools."
+    },
+    {
+      "name": "Caine (Penetration Testing)",
+      "pattern": "caine*.iso",
+      "dl": "https://www.caine-live.net/Downloads/caine14.0.iso",
+      "persist": "NULL",
+      "cat": "Penetration-Testing",
+      "hp": "https://www.caine-live.net/",
+      "official": "Caine",
+      "section": "Penetration Testing",
+      "description": "Ubuntu-based digital forensics environment — widely used by law enforcement and investigators."
+    },
+    {
+      "name": "Demon Linux (Penetration Testing)",
+      "pattern": "demon*.iso",
+      "dl": "",
+      "persist": "NULL",
+      "cat": "Penetration-Testing",
+      "hp": "",
+      "official": "Demon Linux",
+      "section": "Penetration Testing",
+      "description": "Lightweight Debian-based pentesting distro. DISCONTINUED - demonlinux.com is offline and no official download source remains."
+    },
+    {
+      "name": "Kali Linux (Penetration Testing)",
+      "pattern": "kali*live*.iso",
+      "dl": "https://www.kali.org/get-kali/#kali-live",
+      "persist": "casper",
+      "cat": "Penetration-Testing",
+      "hp": "https://www.kali.org",
+      "official": "Kali",
+      "section": "Penetration Testing",
+      "description": "The industry-standard penetration testing distro — 600+ security tools, maintained by Offensive Security."
+    },
+    {
+      "name": "Matriux (Penetration Testing)",
+      "pattern": "Matriux*.iso",
+      "dl": "https://sourceforge.net/projects/matriux/files/latest/download",
+      "persist": "NULL",
+      "cat": "Penetration-Testing",
+      "hp": "https://sourceforge.net/projects/matriux/",
+      "official": "Matriux",
+      "section": "Penetration Testing",
+      "description": "Debian-based security distro with a comprehensive suite of pentesting and forensics tools."
+    },
+    {
+      "name": "Wifislax (Wireless Penetration Testing)",
+      "pattern": "wifislax*.iso",
+      "dl": "https://www.wifislax.com/category/download/",
+      "persist": "NULL",
+      "cat": "Penetration-Testing",
+      "hp": "https://www.wifislax.com/",
+      "official": "Wifislax",
+      "section": "Penetration Testing",
+      "description": "Spanish distro specialized in WiFi security auditing and wireless network penetration testing."
+    },
+    {
+      "name": "Xiaopan (Penetration Testing)",
+      "pattern": "Xiaopan*.iso",
+      "dl": "https://sourceforge.net/projects/xiaopanos/files/latest/download",
+      "persist": "NULL",
+      "cat": "Penetration-Testing",
+      "hp": "https://sourceforge.net/projects/xiaopanos/",
+      "official": "Xiaopan",
+      "section": "Penetration Testing",
+      "description": "Tiny Linux distro focused on wireless network penetration testing tools."
+    },
+    {
+      "name": "Windows 11 Installer ISO",
+      "pattern": "*.iso",
+      "dl": "https://www.microsoft.com/en-us/software-download/windows11",
+      "persist": "NULL",
+      "cat": "Windows-Installers",
+      "hp": "https://www.microsoft.com",
+      "official": "Windows",
+      "section": "Windows Installers",
+      "description": "Microsoft's latest Windows — boot from official ISO to install Windows 11."
+    },
+    {
+      "name": "Windows 10 Installer ISO",
+      "pattern": "*.iso",
+      "dl": "https://www.microsoft.com/en-us/software-download/windows10",
+      "persist": "NULL",
+      "cat": "Windows-Installers",
+      "hp": "https://www.microsoft.com",
+      "official": "Windows",
+      "section": "Windows Installers",
+      "description": "Microsoft's widely-used Windows — boot from official ISO to install Windows 10."
+    },
+    {
+      "name": "Hiren's BootCD PE",
+      "pattern": "HBCD*.iso",
+      "dl": "https://www.hirensbootcd.org/download/",
+      "persist": "NULL",
+      "cat": "Windows-PE",
+      "hp": "https://www.hirensbootcd.org/",
+      "official": "Hiren's BootCD PE",
+      "section": "Windows PE",
+      "description": "Essential Windows PE rescue environment — packed with tools for recovery, diagnostics, and repair."
+    },
+    {
+      "name": "Sergei Strelec WinPE",
+      "pattern": "WinPE*.iso",
+      "dl": "",
+      "persist": "NULL",
+      "cat": "Windows-PE",
+      "hp": "https://sergeistrelec.ru/",
+      "official": "Sergei Strelec WinPE",
+      "section": "Windows PE",
+      "description": "Feature-rich Windows PE with an extensive collection of system tools and utilities."
+    },
+    {
+      "name": "Other Windows PE ISO",
+      "pattern": "*.iso",
+      "dl": "",
+      "persist": "NULL",
+      "cat": "Windows-PE",
+      "hp": "",
+      "official": "",
+      "section": "Windows PE",
+      "description": "Boot a custom Windows PE environment for system maintenance and recovery."
+    },
+    {
+      "name": "Phoenix LiteOS",
+      "pattern": "*Phoenix*.iso",
+      "dl": "https://windowsxlite.com/downloads/",
+      "persist": "casper",
+      "cat": "Windows-On-VHD",
+      "hp": "https://windowsxlite.com/",
+      "official": "Phoenix LiteOS",
+      "section": "Run Phoenix LiteOS X-Lite builds from VHD",
+      "description": "Lightweight Windows-based OS in VHD format — stripped down for fast boot and low resource use."
+    },
+    {
+      "name": "Windows X-Lite",
+      "pattern": "*X-Lite*.iso",
+      "dl": "https://windowsxlite.com/downloads/",
+      "persist": "casper",
+      "cat": "Windows-On-VHD",
+      "hp": "https://windowsxlite.com/",
+      "official": "X-Lite",
+      "section": "Run Phoenix LiteOS X-Lite builds from VHD",
+      "description": "Debloated Windows build in VHD format — minimal Windows installation optimized for performance."
+    },
+    {
+      "name": "Try an Unlisted ISO/IMG",
+      "pattern": "*.iso;*.img",
+      "dl": "NONE",
+      "persist": "NULL",
+      "cat": "Unlisted ISOs",
+      "hp": "",
+      "official": "",
+      "section": "Unlisted Bootable ISO/IMG files",
+      "description": "Boot any ISO or IMG file not in the list — useful for custom or niche distributions."
+    }
+  ]
+}
